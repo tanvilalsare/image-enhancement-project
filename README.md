@@ -28,6 +28,18 @@ Low-quality images (such as CCTV or mobile images) often suffer from poor contra
 * Reduced noise
 * Enhanced edges and clarity
 
+### Original
+![Original](input.jpg)
+
+### CLAHE
+![CLAHE](clahe.jpg)
+
+### Denoised
+![Denoised](denoised.jpg)
+
+### Sharpened
+![Sharpened](sharpened.jpg)
+
 ## ▶️ How to Run
 
 1. Install dependencies:
