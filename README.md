@@ -56,5 +56,5 @@ The method enhances image quality effectively using simple and computationally e
 
 ## Author
 
-Tanvi Sudhir Lalsare
-Lavanya Kataria
+*Tanvi Sudhir Lalsare
+*Lavanya Kataria
